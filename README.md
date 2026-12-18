@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm 顾平安 👋
+# Hi, I'm Gu Ping'an 👋
 
 **Pinganrufeng Studios** · AI-assisted app maker
 
