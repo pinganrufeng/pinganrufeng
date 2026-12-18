@@ -4,8 +4,8 @@
 
 **Pinganrufeng Studios**
 
-I build whatever idea won't leave me alone. New idea, new challenge. That's the fun part.
-有了新想法，就接受新挑战。这就是乐趣所在。
+I like to have fun working on new ideas and challenges together with AI.
+我喜欢和 AI 一起，开心地挑战新的想法。
 
 </div>
 
