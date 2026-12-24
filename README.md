@@ -15,8 +15,8 @@ I like to have fun working on new ideas and challenges together with AI.
 
 | App | What it is |
 |---|---|
-| [**小明 · Little Light**](https://github.com/pinganrufeng/little-light) | A daily planner with alarms. Plan your month, week and day, then look back each evening. |
-| **小音 · Little Sound** | Splits a song into vocals, drums, bass and the rest, so you can remix, sample or study it. I produce music too, so this one started from my own sessions. |
+| [**小明 · Little Light**](https://github.com/pinganrufeng/little-light) | An Android daily planner with alarms that really ring. Plan your month, week and day, then look back each evening. |
+| [**小音 · Little Sound**](https://github.com/pinganrufeng/little-sound-downloads) | A Windows app that takes a song apart into vocals, drums, bass and more, so you can play along, sample it or study it. I make music too, so this one started from my own sessions. |
 
 ### 🛠 How I work · 我的做法
 
