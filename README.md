@@ -17,6 +17,7 @@ I like to have fun working on new ideas and challenges together with AI.
 |---|---|
 | [**小明 · Little Light**](https://github.com/pinganrufeng/little-light) | An Android daily planner with alarms that really ring. Plan your month, week and day, then look back each evening. |
 | [**小音 · Little Sound**](https://github.com/pinganrufeng/little-sound-downloads) | A Windows app for playing songs live without the whole band. It takes each song apart, so you can mute your own part and let the rest play with you. It came from my own problem with playing live. There are [14 short tutorials](https://github.com/pinganrufeng/little-sound-downloads/releases/tag/tutorials). |
+| [**小书 · Little Library**](https://github.com/pinganrufeng/little-library) | A free reading app for Android and Windows. Add your own books, listen to them offline in a natural voice, and keep every note in one journal. |
 
 ### 🛠 How I work · 我的做法
 
